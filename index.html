@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#050505" />
+  <meta name="description" content="Harley-Davidson Fat Boy. Wake the beast: a cinematic concept site." />
+  <title>Fat Boy: Wake the Beast</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header id="nav" inert>
+    <a class="mark" href="#top">Fat Boy</a>
+    <nav aria-label="Main">
+      <a href="#reveal">The bike</a>
+      <a href="#engine">Engine</a>
+      <a href="#custom">Customise</a>
+      <a href="#road">The road</a>
+    </nav>
+    <button id="sound" type="button" aria-pressed="false">Sound off</button>
+  </header>
+
+  <main>
+    <section id="film" aria-label="Wake the beast">
+      <span class="anchor" id="top" data-p="0"></span>
+      <span class="anchor" id="reveal" data-p="0.66"></span>
+      <span class="anchor" id="engine" data-p="0.96"></span>
+
+      <div class="stage">
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <canvas id="embers" aria-hidden="true"></canvas>
+        <p id="hint">Scroll to wake the beast. <span>Click for sound.</span></p>
+        <h1 class="sr">Harley-Davidson Fat Boy. Wake the beast.</h1>
+        <p class="sr">Feel the heat.</p>
+
+        <div class="copy reveal-copy" data-in="0.615" data-out="0.735">
+          <h2 data-heated>Built <br />to be <br />unmistakable.</h2>
+          <p data-heated>A legend forged in steel. Powered by attitude. Made to own every road.</p>
+          <a class="cta" href="#custom">Explore the Fat Boy <b aria-hidden="true">→</b></a>
+        </div>
+
+        <ul class="facts" data-in="0.90" data-out="1.1">
+          <li class="flip" data-x="0.475" data-y="0.55" data-dy="-0.43"><strong data-heated>1,923 cc</strong><span data-heated>Milwaukee-Eight 117 V&#8209;twin</span></li>
+          <li data-x="0.17" data-y="0.545" data-dy="-0.31"><strong data-heated>240 mm</strong><span data-heated>rear tyre</span></li>
+          <li data-x="0.80" data-y="0.565" data-dy="-0.30"><strong data-heated>315 kg</strong><span data-heated>ready to ride</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="custom" aria-labelledby="custom-title">
+      <div class="bike" role="img" aria-label="Fat Boy, side view, with your chosen options"></div>
+      <div class="custom-copy">
+        <h2 id="custom-title" data-heated>Choose your <br />Fat Boy.</h2>
+        <p data-heated>Your machine. Your attitude. Your rules.</p>
+      </div>
+      <form id="options">
+        <fieldset>
+          <legend>Paint</legend>
+          <label><input type="radio" name="paint" value="" checked /><span style="--c:#0c0c0d">Gloss black</span></label>
+          <label><input type="radio" name="paint" value="ember" /><span style="--c:#6d1216">Ember red</span></label>
+          <label><input type="radio" name="paint" value="steel" /><span style="--c:#a9a9a8">Raw steel</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Wheels</legend>
+          <label><input type="radio" name="wheels" value="" checked /><span>Solid disc</span></label>
+          <label><input type="radio" name="wheels" value="laced" /><span>Laced spoke</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Metal</legend>
+          <label><input type="radio" name="finish" value="" checked /><span>Chrome</span></label>
+          <label><input type="radio" name="finish" value="black" /><span>Blacked out</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Seat</legend>
+          <label><input type="radio" name="seat" value="" checked /><span>Black leather</span></label>
+          <label><input type="radio" name="seat" value="tan" /><span>Tan quilted</span></label>
+        </fieldset>
+      </form>
+    </section>
+
+    <section id="road" aria-labelledby="road-title">
+      <video muted loop playsinline preload="none" poster="/stills/road.webp" src="/clips/road.mp4" aria-hidden="true"></video>
+      <div class="road-copy">
+        <h2 id="road-title" data-heated>Now take it <br />outside.</h2>
+        <a class="cta" href="#top">Wake it again</a>
+      </div>
+      <footer>Independent design concept. Not affiliated with or endorsed by Harley-Davidson. Imagery is AI-generated.</footer>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
